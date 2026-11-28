@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot Control</string>
+
+    <string name="connect_robot">Conectar robot</string>
+    <string name="robot_disconnected">Robot: sin conexión</string>
+    <string name="robot_connected">Robot: conectado a %1$s</string>
+    <string name="robot_connecting">Conectando…</string>
+    <string name="robot_error">No se pudo conectar. ¿Está encendido y emparejado?</string>
+    <string name="robot_reconnecting">Robot: reconectando…</string>
+    <string name="robot_error_detail">No se pudo conectar (%1$s). Revisa que el robot esté encendido, emparejado en ESTE teléfono y que no esté conectado a otro.</string>
+    <string name="pair_new">➕ Emparejar otro dispositivo…</string>
+    <string name="robot_lost">Se perdió la conexión con el robot</string>
+    <string name="pick_robot">Elige tu robot</string>
+    <string name="no_paired">No hay dispositivos emparejados. Empareja el módulo (HC-05/HC-06) en los ajustes de Bluetooth.</string>
+    <string name="bt_off">El Bluetooth está apagado o no existe en este equipo.</string>
+    <string name="perm_denied">Se necesita el permiso de Bluetooth para conectar.</string>
+
+    <string name="mode_normal">Normal</string>
+    <string name="mode_gamepad">Con mando</string>
+
+    <string name="gamepad_none">Mando: no detectado</string>
+    <string name="gamepad_found">Mando: %1$s</string>
+    <string name="gamepad_hint">Cruceta o palanca izquierda: mover (puedes combinar, ej. adelante + izquierda)\nL1 / R1: velocidad − / +\nGatillo R2: velocidad analógica\nSoltar todo = detener</string>
+
+    <string name="invert_lr">Invertir ◀ ▶</string>
+    <string name="invert_fb">Invertir ▲ ▼</string>
+    <string name="pair_gamepad">Emparejar mando</string>
+
+    <string name="action_forward">Adelante</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_left">Izquierda</string>
+    <string name="action_right">Derecha</string>
+    <string name="action_forward_left">Adelante + izquierda</string>
+    <string name="action_forward_right">Adelante + derecha</string>
+    <string name="action_back_left">Atrás + izquierda</string>
+    <string name="action_back_right">Atrás + derecha</string>
+    <string name="action_stop">Detenido</string>
+
+    <string name="speed_label">Velocidad: %1$d</string>
+</resources>
